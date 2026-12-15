@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /Mohamed-Ashraf-Portfolio/
+
+Sitemap: https://eslamashraf1117-sys.github.io/Mohamed-Ashraf-Portfolio/sitemap.xml
